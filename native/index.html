@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вход в аккаунт</title>
+</head>
+<body>
+  <header class="page-header">
+    <p>Учебный кабинет</p>
+  </header>
+
+  <main class="page-main">
+    <form class="login-form" method="post" aria-labelledby="login-title">
+      <h1 id="login-title">Вход в аккаунт</h1>
+
+      <button type="button">Войти через Google</button>
+      <button type="button">Войти через VK</button>
+
+      <p>Или войдите по электронной почте</p>
+
+      <div class="form-field">
+        <label for="email">Электронная почта</label>
+        <input id="email" name="email" type="email"
+               autocomplete="username" required>
+      </div>
+
+      <div class="form-field">
+        <label for="password">Пароль</label>
+        <input id="password" name="password" type="password"
+               autocomplete="current-password" required>
+      </div>
+
+      <div class="remember">
+        <input id="remember" name="remember" type="checkbox">
+        <label for="remember">Сохранять сессию</label>
+      </div>
+
+      <button type="submit">Войти</button>
+      <p id="form-message" role="status"></p>
+    </form>
+  </main>
+
+  <footer class="page-footer">
+    <p>Учебный проект по JavaScript</p>
+  </footer>
+</body>
+</html>
