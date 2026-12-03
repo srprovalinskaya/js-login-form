@@ -136,10 +136,6 @@ input[type="checkbox"] {
   font-size: 14px;
 }
 
-#form-message:empty {
-  display: none;
-}
-
 @keyframes show-form {
   from {
     opacity: 0;
