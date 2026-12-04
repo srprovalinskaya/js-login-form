@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: Arial, sans-serif;
+  color: #281f3b;
+  background-color: #f5f2fa;
+}
+
+p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.page-header,
+.page-footer {
+  padding: 16px 24px;
+  background-color: #ffffff;
+}
+
+.page-header {
+  font-weight: bold;
+}
+
+.page-footer {
+  color: #594f67;
+  font-size: 14px;
+  text-align: center;
+}
+
+.page-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  max-width: 420px;
+  padding: 28px;
+  border: 1px solid #ded5eb;
+  border-radius: 16px;
+  background-color: #ffffff;
+  animation: show-form 350ms ease-out;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+label {
+  font-size: 15px;
+}
+
+input,
+button {
+  font: inherit;
+}
+
+input[type="email"],
+input[type="password"],
+button {
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #82738f;
+  border-radius: 8px;
+  color: #281f3b;
+  background-color: #ffffff;
+  transition:
+    background-color 200ms,
+    border-color 200ms;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #eee7f6;
+}
+
+button[type="submit"] {
+  border-color: #583995;
+  background-color: #583995;
+  color: #ffffff;
+}
+
+button[type="submit"]:hover {
+  background-color: #462b7c;
+}
+
+button[type="submit"]:active {
+  background-color: #372160;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid #583995;
+  outline-offset: 3px;
+}
+
+input:user-invalid {
+  border-color: #ad243f;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: #583995;
+}
+
+#form-message {
+  font-size: 14px;
+}
+
+@keyframes show-form {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-main {
+    padding: 20px 12px;
+  }
+
+  .login-form {
+    padding: 18px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .login-form {
+    animation: none;
+  }
+
+  input,
+  button {
+    transition: none;
+  }
+}
